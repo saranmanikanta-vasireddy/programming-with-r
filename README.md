@@ -1,5 +1,5 @@
 # Intern_project
-Vasireddy SaranManikanta
+VasireddySaranManikanta
 
 
 # 📊 Programming with R
